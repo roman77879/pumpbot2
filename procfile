@@ -1,0 +1,2 @@
+worker: python pump.bot.py
+web: python -m http.server $PORT
